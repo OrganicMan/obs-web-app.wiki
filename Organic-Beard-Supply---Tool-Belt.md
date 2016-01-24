@@ -11,6 +11,9 @@ Shopify handles our inventory, cart/checkout, and fulfillment.
 **[Google Apps](https://apps.google.com/intx/en_us/products/)** ([docs](https://apps.google.com/learning-center/))  
 Google Apps is where we can use things like Mail and Calendar.
 
+**[Trello](https://www.trello.com)** ([docs](http://help.trello.com/category/694-category))  
+Trello is used to road map, assign responsibility/accountability, and ensure we [get our shit done](https://www.gyshido.com).
+
 ## Developer Tools - a.k.a "Danger Zone"
 These tools are only useful to developers. **Please do not use these tools unless you know exactly what you're doing.**
 
